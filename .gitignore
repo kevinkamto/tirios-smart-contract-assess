@@ -8,3 +8,5 @@ build/
 ganache.log
 artifacts/
 cache/
+
+yarn.lock
